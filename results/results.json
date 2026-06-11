@@ -1,0 +1,73 @@
+{
+  "MELD Baseline": {
+    "accuracy": {
+      "mean": 58.3,
+      "std": 0.5
+    },
+    "precision": {
+      "mean": 63.2,
+      "std": 0.4
+    },
+    "recall": {
+      "mean": 58.3,
+      "std": 0.5
+    },
+    "f1": {
+      "mean": 45.3,
+      "std": 0.1
+    },
+    "weighted_f1": {
+      "mean": 59.8,
+      "std": 0.0
+    }
+  },
+  "MELD Proposed": {
+    "accuracy": {
+      "mean": 62.7,
+      "std": 0.2
+    },
+    "precision": {
+      "mean": 62.1,
+      "std": 0.3
+    },
+    "recall": {
+      "mean": 62.7,
+      "std": 0.2
+    },
+    "f1": {
+      "mean": 44.0,
+      "std": 1.1
+    },
+    "weighted_f1": {
+      "mean": 62.0,
+      "std": 0.1
+    }
+  },
+  "MELD Ablation (no CRF)": {
+    "accuracy": {
+      "mean": 56.7,
+      "std": 2.1
+    },
+    "precision": {
+      "mean": 62.0,
+      "std": 0.1
+    },
+    "recall": {
+      "mean": 56.7,
+      "std": 2.1
+    },
+    "f1": {
+      "mean": 43.4,
+      "std": 1.1
+    },
+    "weighted_f1": {
+      "mean": 58.2,
+      "std": 1.5
+    }
+  },
+  "stability": {
+    "baseline": 0.32,
+    "proposed": 0.44,
+    "ground_truth": 0.417
+  }
+}
